@@ -6,7 +6,7 @@
 
 ## Welcome
 
-Welcome to my DevOps + AI Project, where I have build an end-to-end DevOps project with an AIOps integration.
+Welcome to DevOps + AI Boutique Project, where I have build an end-to-end DevOps project with an AIOps integration.
 
 
 We will Build the following:
