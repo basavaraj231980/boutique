@@ -46,7 +46,7 @@ DevOps-Practice-Guide/
 
 ---
 
-## Series Structure
+## Project Structure
 
 ### Codex Setup — AI Assistant Configuration
 [`docs/codex-setup.md`](docs/codex-setup.md)
