@@ -1,20 +1,15 @@
-# DevOps + AIOps Series
+# DevOps + AIOps Project
 
-> A full end-to-end DevOps project with AIOps integration — so you can connect the dots between how AI is helping automate DevOps tasks today.
+> A full end-to-end DevOps project with AIOps integration — so we can connect the dots between how AI is helping automate DevOps tasks.
 
 ---
 
 ## Welcome
 
-Hey everyone!
+Welcome to my DevOps + AI Project, where I have build an end-to-end DevOps project with an AIOps integration.
 
-Welcome to my DevOps + AI series where we build an end-to-end DevOps project with an AIOps integration.
 
-A lot of you have been asking: *"when are you going to share a full DevOps project?"*
-
-Well — here we are.
-
-In this series we will:
+We will Build the following:
 
 - Build microservices locally
 - Use AI tools to assist development
@@ -122,25 +117,6 @@ Finally, we explore how AI helps with:
 - DevOps troubleshooting
 
 Because modern DevOps is no longer just automation — it's **automation + intelligence**.
-
----
-
-## Bonus Challenge
-
-You'll get access to this entire repository.
-
-But there's a catch.
-
-The repository includes **intentional issues and troubleshooting tasks**.
-
-Why? Because AI has made things easier. But if you want to grow as an engineer, you must learn how to break systems, debug systems, and fix systems.
-
-Once you implement the project:
-
-1. Fork the repository
-2. Deploy the system
-3. Troubleshoot the issues
-4. Share what you learned — and tag me so I know you're building along
 
 ---
 
